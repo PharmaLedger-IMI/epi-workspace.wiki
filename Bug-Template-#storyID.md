@@ -1,7 +1,7 @@
 # Bug Template Description
 This is proposed lightweight bug reporting template to agree upon so we have some unified way to report the bugs.
 Some notes:
-- remember that the consumer of the bug report is a developer so in order to help him, always open the browser dev console and make a screen or copy paste the errors contents
+- remember that the consumer of the bug report is a developer so in order to help him, always open the browser `developer console` and make a screen or copy paste the errors contents. Example in chrome: type "developer" or "console" in `help` section: [](https://i.ibb.co/LhPrs4N/console.png)
 - please always include the concrete steps that led to the bug so it is reproducible
 - add the bug in the QA column in the board
 - adding a corresponding milestone should be a good practice
