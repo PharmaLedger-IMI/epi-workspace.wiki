@@ -18,8 +18,8 @@ Link to the story's acceptance criteria #111
 - current logged in user's accounts gets deleted
 
 ## Environment
-OS: Windows 10
-Browser: Chrome@latest
+- OS: Windows 10
+- Browser: Chrome@latest
 
 ## Prerequisites
 - user is logged in the application
