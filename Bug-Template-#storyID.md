@@ -1,4 +1,14 @@
-# Story
+# Bug Template
+This is proposed lightweight bug reporting template to agree upon so we have some unified way to report the bugs.
+Some notes:
+- remember that the consumer of the bug report is a developer so in order to help him, always open the browser dev console and make a screen or copy paste the errors contents
+- please always include the concrete steps that led to the bug so it is reproducible
+
+
+here is the following template:
+<hr />
+
+#
 Link to the story's acceptance criteria #111
 
 ## AC's
