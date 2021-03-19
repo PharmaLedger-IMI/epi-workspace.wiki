@@ -8,21 +8,21 @@ Some notes:
 here is the following template:
 <hr />
 
-#
+# Bug Template #storyID
 Link to the story's acceptance criteria #111
 
 ## AC's
 - clit to the button "x"
 - current logged in user's accounts gets deleted
 
-# Environment
+## Environment
 OS: Windows 10
 Browser: Chrome@latest
 
-# Prerequisites
+## Prerequisites
 - user is logged in the application
 
-# Reproduction steps
+## Reproduction steps
 1. I click on button "x"
 2. nothing happen and there is an error in the console
 
