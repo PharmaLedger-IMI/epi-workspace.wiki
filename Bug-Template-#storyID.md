@@ -12,7 +12,7 @@ here is an example following this template:
 <hr />
 
 # Bug Template #storyID
-Link to the story's acceptance criteria #111
+Link to the story's acceptance criteria #storyID
 
 ## AC's
 - clit to the button "x"
