@@ -12,9 +12,11 @@ here is an example following this template:
 <hr />
 
 # Bug Template #storyID
-Link to the story's acceptance criteria #storyID
+
+> Here should be a short one-sentence description of what happen.
 
 ## ACs
+Link to the story's acceptance criteria #storyID or pasted ACs:
 - click to the button "x"
 - current logged in user's accounts gets deleted
 
